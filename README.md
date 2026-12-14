@@ -9,7 +9,7 @@ Recent work includes **POS systems**, **payment settlement**, **event-driven int
 ## Work Experience
 
 ### Java Developer (Contract) — Craft-Idea
-*Assigned to CP MATCH · Apr 2026–Present*
+*Assigned to CP MATCH · Apr–Nov 2026*
 
 - **Axons eDoc:** Developed Spring Boot APIs for document workflows, including CRUD, search and pagination, Excel import/export, status/history tracking, email alerts, and access/print logs.
 - **DRIVS Driver:** Developed NestJS/MongoDB inbox and consent APIs and a Next.js UI. Implemented CSV/SFTP settlement matching and VMP rider updates/notifications; contributed to a LiveKit calling proof of concept.
